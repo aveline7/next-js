@@ -20,7 +20,60 @@
 }
 
 body {
+  margin: 0;
   background: var(--background);
-  color: var(--foreground);
+  color: #171717;
   font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header {
+  box-sizing: border-box;
+  height: 76px;
+  padding-top: 4px;
+  background: #ffffff;
+}
+
+.site-header ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-header li {
+  line-height: 24px;
+}
+
+.profile-page {
+  box-sizing: border-box;
+  min-height: calc(100vh - 76px);
+  padding: 30px 16px 48px;
+  background: #f3f4f6;
+  text-align: center;
+}
+
+.profile-page h1 {
+  margin: 0;
+  font-size: 32px;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.cart-count {
+  margin: 22px 0 0;
+  line-height: 24px;
+}
+
+.cart-controls {
+  display: flex;
+  justify-content: center;
+  gap: 0;
+}
+
+.cart-controls button {
+  border: 0;
+  padding: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
 }
